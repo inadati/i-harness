@@ -23,10 +23,8 @@ asw-marketplace/
 │   │       │   ├── SKILL.md       ← ヒアリング形式で wantree.yml を作成・管理
 │   │       │   └── references/
 │   │       │       └── template.yml
-│   │       ├── plan-review/
-│   │       │   └── SKILL.md       ← ExitPlanMode 後に AUTO-TRIGGER されるレビュースキル
-│   │       └── intent-check/
-│   │           └── SKILL.md       ← AI の意図推論とユーザーの思惑の齟齬を確認するスキル
+│   │       └── plan-review/
+│   │           └── SKILL.md       ← ExitPlanMode 後に AUTO-TRIGGER されるレビュースキル
 │   └── crucible-harness/
 │       └── skills/
 │           ├── crucible-harness/
@@ -45,7 +43,6 @@ asw-marketplace/
 |--------|---------|------|
 | `wantree` | `/asw-utils:wantree` | ヒアリング形式で要件定義YAML（wantree.yml）を作成・管理 |
 | `plan-review` | AUTO-TRIGGER のみ | `ExitPlanMode` 後に自動起動。プランを最小決定事項に分解して1件ずつ確認 |
-| `intent-check` | `/asw-utils:intent-check` | 素材（画像・テキスト等）からAIが推論した意図とユーザーの思惑を1件ずつ照合 |
 | `crucible-harness` | `/crucible-harness` | Phase 0: タスク定義・チェックリスト・パラメータのセットアップ |
 | `crucible-harness:run` | `/crucible-harness:run` | Phase 1-5: 固定チェックリスト×悪魔の代理人×Self-Reflection×Memoryの品質改善ループ |
 
